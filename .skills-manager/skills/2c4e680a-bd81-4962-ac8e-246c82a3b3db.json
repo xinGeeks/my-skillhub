@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c4e680a-bd81-4962-ac8e-246c82a3b3db",
+  "path": "city-sandbox-astra",
+  "path_key": "city-sandbox-astra",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "kyrieai-lab/city-sandbox-astra/city-sandbox-astra",
+    "subpath": null,
+    "branch": null,
+    "revision": "56ddeb5357e42bec987b14a0d05d30a372f8accc"
+  }
+}
